@@ -1,0 +1,8 @@
+# Check output and generated pages: only the widget source is kept
+*
+!*/
+!.gitignore
+!widget.js
+!widget.json
+!look.json
+kept/
