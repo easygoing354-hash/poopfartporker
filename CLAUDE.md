@@ -17,14 +17,12 @@
 * Add comments only where the logic isn't obvious.
 * Don't add new libraries or packages without asking first.
 
-# Project (fill in for each project)
+# Project
 
-* Claude: when we start building something in this repo, remind me to fill in this section.
-
-* What it is:
-* How to run it:
-* Folder layout:
-* Don't touch:
+* What it is: a playground repo. Current project: a budget tracker web app with sample data, bank CSV import, an "Ask Claude" review, and phone widget designs.
+* How to run it: open the published Claude link (https://claude.ai/artifact/CZnnUwcS4mVQxMaasrMoYh), or open `budget/index.html` in a browser.
+* Folder layout: `budget/index.html` is the whole app (one file, no libraries).
+* Don't touch: nothing yet.
 
 # Mistakes to avoid
 
