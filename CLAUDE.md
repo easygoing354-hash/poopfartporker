@@ -19,6 +19,8 @@
 
 # Project (fill in for each project)
 
+* Claude: when we start building something in this repo, remind me to fill in this section.
+
 * What it is:
 * How to run it:
 * Folder layout:
