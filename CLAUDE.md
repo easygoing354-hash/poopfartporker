@@ -22,6 +22,7 @@
 * What it is: a playground repo. Current project: a budget tracker web app with sample data, bank CSV import, an "Ask Claude" review, and phone widget designs.
 * How to run it: open the published Claude link (https://claude.ai/artifact/CZnnUwcS4mVQxMaasrMoYh), or open `budget/index.html` in a browser.
 * Folder layout: `budget/index.html` is the whole app (one file, no libraries).
+* Android widgets live in `widgets/<name>/` (widget.js, widget.json, look.json). Links are in README.md.
 * Don't touch: nothing yet.
 
 # Mistakes to avoid
