@@ -1,7 +1,7 @@
 # About me
 
 * I'm a vibe coder, not a trained software engineer. Explain changes in plain English, briefly.
-* I work on a Chromebook (Chrome OS, Linux terminal).
+* I use the Claude app on a Chromebook. Avoid terminal steps when possible.
 
 # How to work with me
 
