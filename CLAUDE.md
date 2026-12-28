@@ -12,3 +12,14 @@ Six agents live in `.claude/agents/`:
 - **comparer**: compares two or more things of any kind and lays out the differences and trade-offs.
 
 Use them on your own judgment, one or several at once, whenever the work is worth it. Never wait for the user to ask, because they will forget. This is the user's standing request to use these agents. Skip them for tiny changes.
+
+## Done means it passed
+
+Before building, write down a short pass/fail list for the job: what it must do, plus these.
+
+- It was opened and used, not just written.
+- There are no errors when it runs.
+- Any facts or numbers shown were checked against a source.
+- Nothing that worked before is broken.
+
+Then loop: check the work against the list, fix what fails, check again. Use the tester or reviewer agent for the check, so the work isn't judged by the one who made it. Stop after three rounds. Show Shamos finished work that passed; if something still fails, say what and why. For tiny changes, a quick test is enough.
